@@ -1,0 +1,87 @@
+﻿Demand,Budget_Type,Service,Item_Code,Line_Item,Actuals_2024_25,BE_2025_26,RE_2025_26,BE_2026_27
+Demand 21 - Capital Outlay,Capital,Joint / Tri-Service & Other Capital,1,Coordination & Services (Directorate of Ordnance Factories),0.83,2,1,1
+Demand 21 - Capital Outlay,Capital,Joint / Tri-Service & Other Capital,2,Emergency Authorisation for newly created DPSUs,133.58,0,88.02,46.05
+Demand 21 - Capital Outlay,Capital,R&D (DRDO),3,Research  and Development,14096.58,14923.82,15343.82,17250.25
+Demand 21 - Capital Outlay,Capital,Joint / Tri-Service & Other Capital,4,Inspection - Director General Quality Audit (DGQA),10.85,15,25,15
+Demand 21 - Capital Outlay,Capital,Joint / Tri-Service & Other Capital,5,Land,418.87,1021.38,678.89,1237.91
+Demand 21 - Capital Outlay,Capital,Air Force / Aerospace,6,Aircraft and Aero Engines,44364.86,48614.06,72780.15,63733.94
+Demand 21 - Capital Outlay,Capital,Army,7,Heavy and Medium Vehicles,3569.38,3650.52,3696.46,4580.16
+Demand 21 - Capital Outlay,Capital,Joint / Tri-Service & Other Capital,8,Other Equipments,52204.54,63099.03,50760.27,82217.82
+Demand 21 - Capital Outlay,Capital,Joint / Tri-Service & Other Capital,9,Joint Staff,1687.85,2352.82,1689.16,3138.72
+Demand 21 - Capital Outlay,Capital,Joint / Tri-Service & Other Capital,10,Procurement of Rolling Stock,34.9,500,358,450
+Demand 21 - Capital Outlay,Capital,Joint / Tri-Service & Other Capital,11,Ex- Servicemen Contributory Health Scheme,14.42,20,50,60.26
+Demand 21 - Capital Outlay,Capital,Joint / Tri-Service & Other Capital,12,Rashtriya Rifles,217.32,150,222,255
+Demand 21 - Capital Outlay,Capital,Joint / Tri-Service & Other Capital,13,National Cadet Corps,8.43,46,18,20
+Demand 21 - Capital Outlay,Capital,Joint / Tri-Service & Other Capital,14,Construction Works,9214.99,11451.74,10105.82,11752.1
+Demand 21 - Capital Outlay,Capital,Navy,15,Naval Fleet,25566.96,24390.95,21396.81,25023.63
+Demand 21 - Capital Outlay,Capital,Navy,16,Naval Dockyard/ Projects,5618.87,4500,4500,4333.7
+Demand 21 - Capital Outlay,Capital,Joint / Tri-Service & Other Capital,17,Special Projects,849.44,1731.52,1519.89,1989.12
+Demand 21 - Capital Outlay,Capital,Army,18,Projects of the Army,0.71,335,76,89
+Demand 21 - Capital Outlay,Capital,Air Force / Aerospace,19,Projects of the Air Force,261.02,1702.16,1650.91,1618.81
+Demand 21 - Capital Outlay,Capital,Joint / Tri-Service & Other Capital,20,Investment in Public Enterprises,1494,1494,1494,1494
+Demand 20 - Defence Services (Revenue),Revenue,Army,1.01,Pay and Allowances of the Army,113801.21,113756.24,114521.17,118167.91
+Demand 20 - Defence Services (Revenue),Revenue,Army,1.02,Pay and Allowances and miscellaneous expenses of Auxiliary Forces,1969.13,3184.84,3184.84,3273.2
+Demand 20 - Defence Services (Revenue),Revenue,Army,1.03,Pay and Allowances of Civilians,7023.05,8039.74,7817.86,8075.38
+Demand 20 - Defence Services (Revenue),Revenue,Army,1.04,Transportation,5631.78,5400,0,0
+Demand 20 - Defence Services (Revenue),Revenue,Army,1.05,Military Farms,-0.13,1.15,1.15,1.15
+Demand 20 - Defence Services (Revenue),Revenue,Army,1.06,Ex-Servicemen Contributory Health Scheme,10914.78,8317,11000,12100
+Demand 20 - Defence Services (Revenue),Revenue,Army,1.07,Inspection Director General Quality Audit (DGQA),1193.56,1420,1338.44,1370
+Demand 20 - Defence Services (Revenue),Revenue,Army,1.08,Stores,26001.2,28654.01,0,0
+Demand 20 - Defence Services (Revenue),Revenue,Army,1.09,Works,11887.59,12488.9,0,0
+Demand 20 - Defence Services (Revenue),Revenue,Army,1.10,Rashtriya Rifles,9729.94,11290,10599.42,12052.59
+Demand 20 - Defence Services (Revenue),Revenue,Army,1.11,National Cadet Corps,2617.57,2900,3000.21,3037.11
+Demand 20 - Defence Services (Revenue),Revenue,Army,1.12,Agnipath Scheme,6216.74,9414.22,9697.22,15173.68
+Demand 20 - Defence Services (Revenue),Revenue,Army,1.13,Other Expenditure,6580,7166.18,7666.16,7456.1
+Demand 20 - Defence Services (Revenue),Revenue,Army,1.14,Less Revenue Receipts,-5538.36,-4510.78,-5338.9,-4580.21
+Demand 20 - Defence Services (Revenue),Revenue,Army,1.15,Deduct Recoveries of Over Payment,-2.3,-1.5,-1.7,-554.65
+Demand 20 - Defence Services (Revenue),Revenue,Army,1.17,Recoveries,0,0,-40.35,-40.35
+Demand 20 - Defence Services (Revenue),Revenue,Navy,2.01,Pay and Allowances of the Navy,9313.73,10975.97,9261.3,9662.5
+Demand 20 - Defence Services (Revenue),Revenue,Navy,2.02,Pay and Allowances of Civilians,3238.94,3779.55,3650,3797
+Demand 20 - Defence Services (Revenue),Revenue,Navy,2.03,Transportaton,1128.14,1307.19,0,0
+Demand 20 - Defence Services (Revenue),Revenue,Navy,2.04,Repairs and Refits,2546.86,2725.87,0,0
+Demand 20 - Defence Services (Revenue),Revenue,Navy,2.05,Stores,9815.08,11248.21,0,0
+Demand 20 - Defence Services (Revenue),Revenue,Navy,2.06,Works,2279.7,2190.9,0,0
+Demand 20 - Defence Services (Revenue),Revenue,Navy,2.07,Joint Staff,3597.82,4000,4150,4100
+Demand 20 - Defence Services (Revenue),Revenue,Navy,2.08,Agnipath Scheme,544.65,772.29,838.7,1150.5
+Demand 20 - Defence Services (Revenue),Revenue,Navy,2.09,Other Expenditure,1710.15,2019.82,2049.85,2202
+Demand 20 - Defence Services (Revenue),Revenue,Navy,2.10,Less Revenue Receipts,-1439.84,-870,-1400,-870
+Demand 20 - Defence Services (Revenue),Revenue,Air Force,3.01,Pay and Allowances of the Air Force,20196.29,21017.03,20453.22,20536.83
+Demand 20 - Defence Services (Revenue),Revenue,Air Force,3.02,Pay and Allowances of Civilians,1936.51,1670,2072.7,2231.2
+Demand 20 - Defence Services (Revenue),Revenue,Air Force,3.03,Transportation,1171.39,1220,0,0
+Demand 20 - Defence Services (Revenue),Revenue,Air Force,3.04,Stores,22950.05,25000,0,0
+Demand 20 - Defence Services (Revenue),Revenue,Air Force,3.05,Works,3474,3859.97,0,0
+Demand 20 - Defence Services (Revenue),Revenue,Air Force,3.06,Agnipath Scheme,698.36,853,931,1072
+Demand 20 - Defence Services (Revenue),Revenue,Air Force,3.07,Special Projects,0.16,1,1,1
+Demand 20 - Defence Services (Revenue),Revenue,Air Force,3.08,Other Expenditure,1310.08,1379,1729,1900
+Demand 20 - Defence Services (Revenue),Revenue,Air Force,3.09,Less Revenue Receipts,-2405.18,-1300,-2025.38,-1300
+Demand 20 - Defence Services (Revenue),Revenue,Directorate of Ordnance,4.01,Direction and Administration,415.07,480,502.9,450.5
+Demand 20 - Defence Services (Revenue),Revenue,Directorate of Ordnance,4.02,Less Revenue Receipts,-240.04,-10.5,-10.5,-10.5
+Demand 20 - Defence Services (Revenue),Revenue,R&D (DRDO),5.01,Training,27.03,25,28,28
+Demand 20 - Defence Services (Revenue),Revenue,R&D (DRDO),5.02,Research /Research Development,928.47,1100,950,981
+Demand 20 - Defence Services (Revenue),Revenue,R&D (DRDO),5.03,Pay and Allowances of  Service Personnel,733.31,747,747,775
+Demand 20 - Defence Services (Revenue),Revenue,R&D (DRDO),5.04,Pay and Allowances of Civilians,4172.25,4596,4356,4525
+Demand 20 - Defence Services (Revenue),Revenue,R&D (DRDO),5.05,Transportation,197.58,220,0,0
+Demand 20 - Defence Services (Revenue),Revenue,R&D (DRDO),5.06,Stores,2871.92,3198.5,0,0
+Demand 20 - Defence Services (Revenue),Revenue,R&D (DRDO),5.07,Works,1393.21,1556.5,0,0
+Demand 20 - Defence Services (Revenue),Revenue,R&D (DRDO),5.08,Other Expenditure,742.55,750,760.45,800
+Demand 20 - Defence Services (Revenue),Revenue,R&D (DRDO),5.09,Less Revenue Receipts,-369.49,-300,-300,-300
+Demand 20 - Defence Services (Revenue),Revenue,Army,6.01,Transportation,0,0,5662.32,5738
+Demand 20 - Defence Services (Revenue),Revenue,Army,6.02,Stores,0,0,30965.6,29115.58
+Demand 20 - Defence Services (Revenue),Revenue,Army,6.03,Works,0,0,13415.13,13205.21
+Demand 20 - Defence Services (Revenue),Revenue,Army,6.04,Spectrum Charges,0,0,17469.13,19769.03
+Demand 20 - Defence Services (Revenue),Revenue,Army,6.05,Recoveries,0,0,-120.75,-120.75
+Demand 20 - Defence Services (Revenue),Revenue,Navy,7.01,Transportation,0,0,1101,1002.54
+Demand 20 - Defence Services (Revenue),Revenue,Navy,7.02,Repairs and Refits,0,0,2916,3000
+Demand 20 - Defence Services (Revenue),Revenue,Navy,7.03,Stores,0,0,10487.18,11514.01
+Demand 20 - Defence Services (Revenue),Revenue,Navy,7.04,Works,0,0,2222.25,2205.02
+Demand 20 - Defence Services (Revenue),Revenue,Navy,7.05,Spectrum Charges,0,0,8661.43,9036.43
+Demand 20 - Defence Services (Revenue),Revenue,Air Force,8.01,Transportation,0,0,1265,1300
+Demand 20 - Defence Services (Revenue),Revenue,Air Force,8.02,Stores,0,0,24735.53,25154.46
+Demand 20 - Defence Services (Revenue),Revenue,Air Force,8.03,Works,0,0,3937.93,3859.97
+Demand 20 - Defence Services (Revenue),Revenue,Air Force,8.04,Spectrum Charges,0,0,10000,8394.54
+Demand 20 - Defence Services (Revenue),Revenue,R&D (DRDO),9.01,Transportation,0,0,220,225
+Demand 20 - Defence Services (Revenue),Revenue,R&D (DRDO),9.02,Stores,0,0,3198.5,3205.25
+Demand 20 - Defence Services (Revenue),Revenue,R&D (DRDO),9.03,Works,0,0,1443.05,1610.75
+Demand 22 - Defence Pensions,Revenue,Pensions,22.00,Defence Pensions (Net of Recoveries),157653.65,160795,169186.5,171338.22
+Demand 19 - MoD (Civil),Revenue,"MoD Civil (BRO, Coast Guard & Admin)",19.01,MoD Civil Revenue (Net),16767.97,16295.35,16137.85,16851.36
+Demand 19 - MoD (Civil),Capital,"MoD Civil (BRO, Coast Guard & Admin)",19.02,MoD Civil Capital (Net),10848.48,12387.62,10963.15,11703.25
